@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <h1>📁 Category To-Do List</h1>
+
+    <div class="task-input">
+      <input type="text" id="categoryInput" placeholder="New Category (e.g. Gardening)" />
+      <button id="addCategoryBtn">Add Category</button>
+    </div>
+
+    <div id="taskList"></div>
+
+    <!-- Save and Download Buttons -->
+    <div style="text-align: center; margin-top: 20px;">
+      <button id="manualSaveBtn" class="save-button">💾 Save Tasks</button>
+      <button id="downloadBtn" class="save-button" style="margin-top: 10px;">⬇️ Download as File</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
